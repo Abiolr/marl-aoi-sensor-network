@@ -1,7 +1,5 @@
 # Decentralized MARL for AoI Optimization in Wireless IoT Networks
 
-This repository contains the source code and simulation environment for the paper: **Decentralized Reinforcement Learning for Age-of-Information Optimization in Energy-Constrained Wireless IoT Networks** by Abiola Raji and Aresh Dadlani (Mount Royal University).
-
 ## Overview
 
 Timely status updating is critical in wireless IoT monitoring systems, particularly for applications like wildfire detection where stale sensor readings degrade situational awareness. This project provides a fully decentralized Multi-Agent Reinforcement Learning (MARL) framework to minimize the Age of Information (AoI) in energy-constrained wireless sensor networks.
