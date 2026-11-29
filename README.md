@@ -18,19 +18,3 @@ The simulation relies on standard Python libraries. To install the necessary dep
 pip install numpy matplotlib
 ```
 
-## Usage
-
-Open `MARL_AoI_Simulation.ipynb` in Jupyter or VS Code. Adjust the global configuration variables at the top of the notebook (e.g., `NUM_SENSORS`, `NUM_EPISODES`, `ALPHA`) and run all cells to train the agents, evaluate the policies, and generate convergence and average AoI comparison graphs.
-
-## Citation
-
-If you use this code or framework in your research, please cite our paper:
-
-```bibtex
-@article{raji2026decentralized,
-  title={Decentralized Reinforcement Learning for Age-of-Information Optimization in Energy-Constrained Wireless IoT Networks},
-  author={Raji, Abiola and Dadlani, Aresh},
-  journal={arXiv preprint},
-  year={2026}
-}
-```
